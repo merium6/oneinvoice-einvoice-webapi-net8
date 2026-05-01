@@ -1,0 +1,11 @@
+{
+  "SMTP": {
+    "Username": "your-email@example.com",
+    "Password": "CHANGE_ME",
+    "IncomingServer": "imap.hostinger.com",
+    "IMAPPort": 993,
+    "POPPort": 995,
+    "OutgoingServer": "smtp.hostinger.com",
+    "SMTPPort": 587
+  }
+}

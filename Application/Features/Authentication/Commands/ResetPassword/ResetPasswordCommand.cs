@@ -1,0 +1,12 @@
+﻿using Application.Abstractions.Messaging;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+
+namespace Application.Features.Authentication.Commands.ResetPassword;
+
+public sealed record ResetPasswordCommand(string OtpToken,string Password,string ConfirmPassword) : ICommand;
+

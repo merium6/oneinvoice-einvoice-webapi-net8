@@ -1,0 +1,7 @@
+{
+  "Encrypt": {
+    "Key": "CHANGE_ME_16_CHARS",
+    "iv": "CHANGE_ME_16_CHARS"
+  }
+
+}

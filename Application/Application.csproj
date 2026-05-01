@@ -1,0 +1,47 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Common\EmailTemplate\PdfService.cs" />
+    <Compile Remove="Common\EmailTemplate\PdfTemplate.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="14.0.0" />
+    <PackageReference Include="FluentValidation" Version="11.11.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="11.11.0" />
+    <PackageReference Include="GrapeCity.Documents.Html" Version="7.2.3" />
+    <PackageReference Include="GrapeCity.Documents.Pdf" Version="7.2.3" />
+    <PackageReference Include="iTextSharp" Version="5.5.13.4" />
+    <PackageReference Include="itextsharp.xmlworker" Version="5.5.13.4" />
+    <PackageReference Include="MediatR" Version="12.4.1" />
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="9.0.3" />
+    <PackageReference Include="Serilog.AspNetCore" Version="9.0.0" />
+    <PackageReference Include="System.Linq.Expressions" Version="4.3.0" />
+    <PackageReference Include="UblSharp" Version="1.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Domain\Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Common\wkhtmltopdf\bin\" />
+    <Folder Include="Features\Authentication\Commands\Delete\" />
+    <Folder Include="Features\Authentication\Commands\Update\" />
+    <Folder Include="Features\Authentication\Queries\Get\" />
+    <Folder Include="Features\InvoiceResponseError\Command\Create\" />
+    <Folder Include="Features\Invoice\Commands\SearchTaxPayerTin\" />
+    <Folder Include="Features\Role - Copy %282%29 - Copy %286%29 - Copy\Commands\Create\" />
+    <Folder Include="Features\Role - Copy %282%29 - Copy %286%29 - Copy\Commands\Delete\" />
+    <Folder Include="Features\Role - Copy %282%29 - Copy %286%29 - Copy\Commands\Update\" />
+    <Folder Include="Features\Role - Copy %282%29 - Copy %286%29 - Copy\Queries\Get\" />
+    <Folder Include="Features\Invoice\Commands\Delete\" />
+  </ItemGroup>
+
+</Project>

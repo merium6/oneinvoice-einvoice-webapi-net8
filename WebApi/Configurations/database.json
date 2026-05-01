@@ -1,0 +1,5 @@
+{
+  "ConnectionStrings": {
+    "EInvoiceDbConnection": "Server=localhost\\SQLEXPRESS;Database=EInvoice;Trusted_Connection=True;TrustServerCertificate=True;"
+  }
+}

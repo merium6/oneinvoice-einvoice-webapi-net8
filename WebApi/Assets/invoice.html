@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice Template</title>
+</head>
+
+<body style="font-family: Arial, sans-serif; margin: 0; padding: 20px; width: 900px; margin: 0 auto;">
+    <table style="width: 100%; border-collapse: collapse;" cellpadding="0" cellspacing="0">
+        <tr>
+            <!-- Main content table -->
+            <td style="padding: 20px;">
+                <!-- Header Section -->
+                <table style="width: 100%; border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <!-- Left Header Section -->
+                        <td style="width: 60%; vertical-align: top;">
+                            <table style="width: 100%; border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td>
+                                        <h4 style="margin: 0 0 10px 0px; color: #333;"> One Invoice </h4>
+                                        <p style="margin: 5px 0; font-size: 12px;">{{SupplierAddress}}</p>
+                                        <p style="margin: 5px 0; font-size: 12px;">{{SupplierName}}</p>
+                                        <p style="margin: 5px 0; font-size: 12px;">{{supplierCity}} {{supplierpostalzone}}</p>
+                                        <p style="margin: 5px 0; font-size: 12px;">{{SupplierCountry}}</p>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <table style="margin-top: 15px; font-size: 12px; border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                                            <tr>
+                                                <td>TIN</td>
+                                                <td>&nbsp;<span>:</span>&nbsp; &nbsp;  {{TIN}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td>BRN</td>
+                                                <td>&nbsp;<span>:</span>&nbsp;&nbsp;  {{BRN}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td>SST ID</td>
+                                                <td>&nbsp;<span>:</span>&nbsp;&nbsp;   {{SSTId}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td>MISC Code</td>
+                                                <td>&nbsp;<span>:</span>&nbsp; &nbsp; {{MISCNO}}</td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 115px;">
+                                        <table style="width: 95%; border-collapse: collapse; background-color: #f9f9f9;" cellpadding="0" cellspacing="0">
+                                            <tr>
+                                                <td style="padding-bottom: 5px;">
+                                                    <h4 style="margin: 10px 0 10px 10px; color: #333;">Buyer Detail</h4>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <table style="width: 100%; border-collapse: collapse; font-size: 12px;" cellpadding="0" cellspacing="0">
+                                                        <tr>
+                                                            <td style="padding: 5px; width: 100px;"><strong>Name</strong></td>
+                                                            <td style="padding: 5px;"> <span>:</span>&nbsp;&nbsp;  {{BuyerName}}</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="padding: 5px;"><strong>Address</strong></td>
+                                                            <td style="padding: 5px;"> <span>:</span>&nbsp; &nbsp;  {{BuyerAddress}}</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="padding: 5px;"></td>
+                                                            <td style="padding: 5px; padding-left: 12px;">  &nbsp;&nbsp;  {{postalzone}} KL</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="padding: 5px;"></td>
+                                                            <td style="padding: 5px; padding-left: 12px;">  &nbsp; &nbsp; {{CountryName}}</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="padding: 5px;"><strong>TIN #</strong></td>
+                                                            <td style="padding: 5px;"> <span>:</span>&nbsp;&nbsp; {{BuyerTIN}}</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="padding: 5px;"><strong>BRN</strong></td>
+                                                            <td style="padding: 5px;"> <span>:</span>&nbsp;&nbsp;  {{BuyerBRN}}</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="padding: 5px;"><strong>Contact</strong></td>
+                                                            <td style="padding: 5px;"> <span>:</span>&nbsp;&nbsp; {{BuyerConatact}}</td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="padding: 5px;"><strong>Email</strong></td>
+                                                            <td style="padding: 5px;">  <span>:</span>&nbsp;&nbsp; {{BuyerEmail}}</td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+
+                        <!-- Right Header Section -->
+                        <td style="width: 40%; vertical-align: top; text-align: right;">
+                            <table width="100%" cellspacing="0" cellpadding="0" border="0" style="border-collapse: collapse;">
+                                <tr>
+                                    <td width="33%" valign="bottom">
+                                        <h4 style="font-size: 12px; margin: 0 0 5px 0;">Original</h4>
+                                    </td>
+                                    <td width="33%" align="center" valign="top" style="padding-bottom: 10px;">
+                                    </td>
+                                    <td width="33%" align="right" valign="bottom" style="padding: 0;">
+                                        <table style="border-collapse: collapse; margin-left: auto;" cellpadding="0" cellspacing="0">
+                                            <tr>
+                                                <td style="background-color: #ffc107; padding: 9px 4px; margin-bottom: 5px;"></td>
+                                                <td style="padding-left: 10px;">
+                                                    <h2 style="text-transform: uppercase; margin: 0; font-size: 18px; font-weight: bold;">INVOICE</h2>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="3" style="height: 1px;">
+                                        <div style="border: none; height: 2px; background-image: repeating-linear-gradient(to right, #2273dd, #ffffff 2px, transparent 6px);"></div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="3" style="padding-top: 10px;">
+                                        <table style="width: 100%; border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                                            <tr>
+                                                <td style="width: 33%; text-align: left;">
+                                                    <p style="color: #999; font-size: 12px; margin: 0 0 10px 0;">Document Num</p>
+                                                    <p style="font-weight: bold; font-size: 12px; margin: 0; white-space: nowrap;">{{DocNo}}</p>
+                                                </td>
+                                                <td style="width: 33%; text-align: center;">
+                                                    <p style="color: #999; font-size: 12px; margin: 0 0 10px 0;">Document Date</p>
+                                                    <p style="font-weight: bold; font-size: 14px; margin: 0; white-space: nowrap;">{{DocDate}}</p>
+                                                </td>
+                                                <td style="width: 33%; text-align: right;">
+                                                    <p style="color: #999; font-size: 12px; margin: 0 0 10px 0;">Page</p>
+                                                    <p style="font-weight: bold; font-size: 12px; margin: 0; white-space: nowrap;">1/1</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="3" style="height: 1px;">
+                                        <div style="border: none; height: 2px; background-image: repeating-linear-gradient(to right, #2273dd, #ffffff 2px, transparent 6px);"></div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td colspan="3">
+                                        <table style="margin-top: 15px; font-size: 12px; text-align: left; width: 100%;" cellpadding="0" cellspacing="0">
+                                            <tr>
+                                                <td style="width: 40%; font-weight: bold;">Doc Num</td>
+                                                <td style="width: 5%;">:</td>
+                                                <td style="width: 55%;">{{DocNo}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="font-weight: bold;">E-Invoice Type</td>
+                                                <td>:</td>
+                                                <td>{{EINoiceType}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="font-weight: bold;">LHDN UUID</td>
+                                                <td>:</td>
+                                                <td>{{UUID}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="font-weight: bold;">LHDN Doc Submission ID</td>
+                                                <td>:</td>
+                                                <td>{{DocUUID}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="font-weight: bold;">Original Invoice Ref</td>
+                                                <td>:</td>
+                                                <td>{{InvoiceRef}}</td>
+                                            </tr>
+                                        </table>
+                                    </td>
+
+                                </tr>
+                                <tr>
+                                    <td colspan="3" style="padding-top: 20px; text-align: left;">
+                                        <img src="{{QrCode}}" alt="QR Code" style="width: 200px; height: 150px;">
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <!-- Invoice Items Section -->
+                <table style="width: 100%; border-collapse: collapse; margin-bottom: 50px;" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td style="height: 2px; padding-bottom: 30px;">
+                            <div style="border: none; height: 2px; background-image: repeating-linear-gradient(to right, #2273dd, #ffffff 2px, transparent 6px);"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <table style="width: 100%; border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                                <thead>
+                                    <tr style="font-size: 12px;">
+                                        <th style="padding: 10px; text-align: left; border-bottom: 1px solid #3498db;">No.</th>
+                                        <th style="padding: 10px; text-align: left; border-bottom: 1px solid #3498db;">Classification</th>
+                                        <th style="padding: 10px; text-align: left; border-bottom: 1px solid #3498db;">Description</th>
+                                        <th style="padding: 10px; text-align: right; border-bottom: 1px solid #3498db;">Quantity</th>
+                                        <th style="padding: 10px; text-align: right; border-bottom: 1px solid #3498db;">UoM</th>
+                                        <th style="padding: 10px; text-align: right; border-bottom: 1px solid #3498db;">Price</th>
+                                        <th style="padding: 10px; text-align: right; border-bottom: 1px solid #3498db;">Tax %</th>
+                                        <th style="padding: 10px; text-align: right; border-bottom: 1px solid #3498db;">Total</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr style="font-size: 12px;">
+                                        <td style="padding: 10px; text-align: left; border-bottom: 2px solid #3498db;">001</td>
+                                        <td style="padding: 10px; text-align: left; border-bottom: 2px solid #3498db;">{{Classification}}</td>
+                                        <td style="padding: 10px; text-align: left; border-bottom: 2px solid #3498db;">{{Description}}</td>
+                                        <td style="padding: 10px; text-align: right; border-bottom: 2px solid #3498db;">{{Quantity}}</td>
+                                        <td style="padding: 10px; text-align: right; border-bottom: 2px solid #3498db;">{{UoM}}</td>
+                                        <td style="padding: 10px; text-align: right; border-bottom: 2px solid #3498db;">{{Price}}</td>
+                                        <td style="padding: 10px; text-align: right; border-bottom: 2px solid #3498db;">{{TaxRate}}</td>
+                                        <td style="padding: 10px; text-align: right; border-bottom: 2px solid #3498db;">{{Total}}</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <!-- Tax Details & Totals Section -->
+                <table style="width: 100%; border-collapse: collapse; margin-bottom: 20px;" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td style="width: 50%; vertical-align: top;">
+                            <!-- Tax Details -->
+                            <table style="width: 100%; border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td>
+                                        <table style="width: 100%; border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                                            <tr>
+                                                <td style="background-color: #ffc107; padding: 7px 2px; margin-bottom: 5px; width: 10px;"></td>
+                                                <td style="padding-left: 10px;">
+                                                    <h2 style="margin: 0; font-size: 13px; font-weight: bold;">Tax Details</h2>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <table style="width: 100%; border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                                            <thead>
+                                                <tr style="background-color: #f4fdff; font-size: 12px;">
+                                                    <th style="padding: 8px; text-align: left; border-bottom: 1px solid #3498db;">Tax %</th>
+                                                    <th style="padding: 8px; text-align: right; border-bottom: 1px solid #3498db;">Net</th>
+                                                    <th style="padding: 8px; text-align: right; border-bottom: 1px solid #3498db;">Tax</th>
+                                                    <th style="padding: 8px; text-align: right; border-bottom: 1px solid #3498db;">Gross</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody>
+                                                <tr style="font-size: 12px;">
+                                                    <td style="padding: 8px; border-bottom: 2px solid #3498db;">{{TaxRate}}</td>
+                                                    <td style="padding: 8px; border-bottom: 2px solid #3498db; text-align: right;">{{netAmount}}</td>
+                                                    <td style="padding: 8px; border-bottom: 2px solid #3498db; text-align: right;">{{Tax}}</td>
+                                                    <td style="padding: 8px; border-bottom: 2px solid #3498db; text-align: right;">{{Total}}</td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 30px;">
+                                        <table style="width: 100%; border-collapse: collapse; border-bottom: 2px solid #3498db;" cellpadding="0" cellspacing="0">
+                                            <tr>
+                                                <td style="padding-bottom: 5px;">
+                                                    <table style="border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                                                        <tr>
+                                                            <td style="background-color: #ffc107; padding: 7px 2px; margin-bottom: 5px; width: 10px;"></td>
+                                                            <td style="padding-left: 10px;">
+                                                                <h2 style="margin: 0; font-size: 13px; font-weight: bold;">Additional Expenses:</h2>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td style="text-align: right; padding-bottom: 5px;">
+                                                    <p style="margin: 0; font-size: 12px;">Shipping Type:</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="padding-top: 30px;">
+                                        <table style="width: 100%; border-collapse: collapse; border-bottom: 2px solid #3498db;" cellpadding="0" cellspacing="0">
+                                            <tr>
+                                                <td style="padding-bottom: 5px;">
+                                                    <table style="border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                                                        <tr>
+                                                            <td style="background-color: #ffc107; padding: 7px 2px; margin-bottom: 5px; width: 10px;"></td>
+                                                            <td style="padding-left: 10px;">
+                                                                <h2 style="margin: 0; font-size: 13px; font-weight: bold;">Payment Term:</h2>
+                                                            </td>
+                                                        </tr>
+                                                    </table>
+                                                </td>
+                                                <td style="text-align: right; padding-bottom: 5px;">
+                                                    <p style="margin: 0; font-size: 12px;">- Cash Basis -</p>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                        <td style="width: 10px;"></td>
+                        <td style="width: 37%; vertical-align: top;">
+                            <!-- Totals Summary -->
+                            <table style="width: 100%; border-collapse: collapse; font-size: 12px;" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td style="text-align: left;">Invoice Subtotal:</td>
+                                    <td style="text-align: right; font-weight: bold;">{{netAmount}}</td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" style="padding: 0;">
+                                        <div style="height: 2px; background-image: repeating-linear-gradient(to right, #2273dd, #ffffff 2px, transparent 6px); margin-bottom: 12px;"></div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="text-align: left;">Total Before Tax:</td>
+                                    <td style="text-align: right; font-weight: bold;">{{netAmount}}</td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" style="padding: 0;">
+                                        <div style="height: 2px; background-image: repeating-linear-gradient(to right, #2273dd, #ffffff 2px, transparent 6px); margin-bottom: 12px;"></div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td style="text-align: left;">Total Tax Amount:</td>
+                                    <td style="text-align: right; font-weight: bold;">{{Tax}}</td>
+                                </tr>
+                                <tr>
+                                    <td colspan="2" style="padding: 0;">
+                                        <div style="height: 2px; background-image: repeating-linear-gradient(to right, #2273dd, #ffffff 2px, transparent 6px); margin-bottom: 12px;"></div>
+                                    </td>
+                                </tr>
+                                <tr style="border-bottom: 2px solid #3498db;">
+                                    <td>
+                                        <table style="border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                                            <tr>
+                                                <td style="background-color: #ffc107; padding: 7px 2px; margin-bottom: 5px; width: 10px;"></td>
+                                                <td style="padding-left: 10px;">
+                                                    <h2 style="margin: 0; font-size: 13px; font-weight: bold;">Total Amount:</h2>
+                                                </td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td style="text-align: right; font-weight: bold; font-size: 13px;">{{Total}}</td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                </table>
+
+                <!-- Footer Section -->
+                <table style="width: 100%; border-collapse: collapse;" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td style="height: 2px;">
+                            <div style="height: 2px; background-image: repeating-linear-gradient(to right, #2273dd, #ffffff 2px, transparent 6px); margin-bottom: 12px;"></div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <table style="width: 100%; border-collapse: collapse; font-size: 11px;" cellpadding="0" cellspacing="0">
+                                <tr>
+                                    <td style="padding: 4px; vertical-align: top; width: 25%;">
+                                        <p style="margin: 3px 0; color: #777;">CEO:</p>
+                                        <p style="margin: 3px 0; color: #777;">Tax Official:</p>
+                                        <p style="margin: 3px 0; color: #777;">Headquarters:</p>
+                                        <p style="margin: 3px 0; color: #777;">Website:</p>
+                                    </td>
+                                    <td style="padding: 4px; vertical-align: top; width: 25%;">
+                                        <p style="margin: 3px 0; color: #777;">Phone:</p>
+                                        <p style="margin: 3px 0; color: #777;">Fax:</p>
+                                        <p style="margin: 3px 0; color: #777;">E-Mail:</p>
+                                        <p style="margin: 3px 0; color: #777;">Tax No.:</p>
+                                        <p style="margin: 3px 0; color: #777;">Tax ID No.:</p>
+                                    </td>
+                                    <td style="padding: 4px; vertical-align: top; width: 25%;">
+                                        <p style="margin: 3px 0; color: #777;">Bank Name:</p>
+                                        <p style="margin: 3px 0; color: #777;">Bank Account:</p>
+                                        <p style="margin: 3px 0; color: #777;">Bank Code:</p>
+                                        <p style="margin: 3px 0; color: #777;">Swift/BIC Code:</p>
+                                        <p style="margin: 3px 0; color: #777;">IBAN:</p>
+                                    </td>
+                                    <td style="padding: 4px; vertical-align: top; width: 25%;">
+                                    </td>
+                                </tr>
+                            </table>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td style="text-align: right; padding-top: 30px;">
+                            <p style="font-size: 11px; margin: 0;">Printed by One Invoice</p>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>

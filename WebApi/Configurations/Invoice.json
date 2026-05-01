@@ -1,0 +1,7 @@
+{
+  "Invoice": {
+    "InvoiceTemplate": "Assets/invoice.html",
+    "WKhtmltoxexe": "Assets/Wkhtmltox/bin/wkhtmltopdf.exe"
+  }
+
+}

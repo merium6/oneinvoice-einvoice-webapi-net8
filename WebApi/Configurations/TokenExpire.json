@@ -1,0 +1,8 @@
+{
+  "TokenExpire": {
+    "ForgetPasswordTokenExpire": 5,
+    "Days":  0,
+    "Hour": 0,
+    "Mintus" : 60
+  }
+}

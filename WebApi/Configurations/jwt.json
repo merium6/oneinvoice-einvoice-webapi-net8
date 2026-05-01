@@ -1,0 +1,7 @@
+{
+  "Jwt": {
+    "Issuer": "EInvoice",
+    "Audience": "EInvoice",
+    "SecretKey": "CHANGE_ME_BASE64_SECRET"
+  }
+}
